@@ -4,10 +4,10 @@ class MyDocument extends Document {
     return (
       <Html lang="en">
         <Head>
-          <link rel="icon" type="image/x-icon" href="/static/favicons/favicon.ico" />
+          <link rel="icon" type="image/x-icon" href="/workshops/static/favicons/favicon.ico" />
           <link rel="manifest" href="/static/favicons/site.webmanifest" />
           <link rel="mask-icon" href="/static/favicons/safari-pinned-tab.svg" color="#5bbad5" />
-          <link rel="shortcut icon" href="/static/favicons/favicon.ico" />
+          <link rel="shortcut icon" href="/workshops/static/favicons/favicon.ico" />
           <meta name="msapplication-TileColor" content="#2b5797" />
           <meta name="msapplication-config" content="/static/favicons/browserconfig.xml?v=2" />
           <meta name="theme-color" content="#ffffff" />
