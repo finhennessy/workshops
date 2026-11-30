@@ -118,7 +118,7 @@ echo "checkpointctl inspect /tmp/\$CHECKPOINT_FILE"
 Once `checkpointctl` is installed in your web terminal run the command below to inspect the process tree of your checkpoint(s).
 
 ```bash
-checkpointctl inspect --ps-tree-env /tmp/checkpoint-payment-gateway_payment-gateway*
+checkpointctl inspect --ps-tree /tmp/checkpoint-payment-gateway_payment-gateway*
 ```
 
 You should see a summary of the process tree that was running inside the container at the point in time the checkpoint was taken, an example is below. Of interest from a forensics perspective is the process with id `235` which is running a bash script `exfil.sh`.
