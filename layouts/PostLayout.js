@@ -115,7 +115,7 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
               </div>
               <div className="pt-4 xl:pt-8">
                 <Link
-                  href="/workshop"
+                  href="/"
                   className="text-primary-800 hover:text-primary-900 dark:hover:text-primary-400"
                 >
                   &larr; Back to the exercise list
